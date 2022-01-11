@@ -1,0 +1,6 @@
+|SI.NO| Student Name  | Student USN  |       Adress                   | Hobbies           |   Photo      |
+|-----|---------------|--------------|--------------------------------|-------------------|--------------|
+|1    |DHRUV          | 01FE21BCS215 | BHAVANI NAGAR HUBLI            | Nothing           |    ![](https://images.unsplash.com/photo-1494976388531-d1058494cdd8?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxleHBsb3JlLWZlZWR8M3x8fGVufDB8fHx8&w=1000&q=80)          | 
+|2    |DEVARAJ        | 01FE21BCI044 | VEERABHADRESHWAR NAGAR RAMDURG | PLAYING CRICKET   |  ![](https://c4.wallpaperflare.com/wallpaper/480/860/35/lamborghini-car-green-cars-vehicle-rain-hd-wallpaper-preview.jpg)           |
+|3    |PRERANA        | 01FE21BEC292 | BASAVA NAGAR VIJAYAPUR         | PLAYING BADMINTON |   ![](https://wallpaperaccess.com/full/33115.jpg)          |
+|4    |NANDITA        | 01FE21BEIo53 | NAVANAGAR HUBLI                | PLAYING BADMINTON |    ![](https://c4.wallpaperflare.com/wallpaper/279/776/836/lamborghini-sc18-supercar-2018-cars-4k-wallpaper-preview.jpg)         |
